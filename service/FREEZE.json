@@ -1,0 +1,16 @@
+{
+  "files": {
+    "MODEL_MANIFEST.json": "d9074cb112710fac37359068dc933ab27ffaf2d53b476f350600881cb1402ef0",
+    "attention.py": "9c887f4e5f8ea2858f79a629e684ea71b07359d49d2a0bf31b5f993cb367e547",
+    "backends.py": "5f1aa212a4630d8644bfb644962e0428c1f6f0102446861e2cde53e98d69fec7",
+    "calibration.json": "565b2b1913b916e884ea6c8b1020801b3596570c25c5a5397beddf248c951bb2",
+    "config.json": "deb6fea8a2b3ff25fc466d2d543089909b61b974b533856e5945ebd872b9052f",
+    "core.py": "62158d403bb10809b0c5bdd434ef52930def7aee86ef6c7a072b66b637f69f24",
+    "item_deadline.py": "dcb931ba7789cc307c390ed433c49ee7e8dfbc8c899cef6c7134fa456fc49ba1",
+    "launch.py": "3d05a90f37311c62a877931280ce43bcca9ec8ba72033a16d89387624b5f4dcf",
+    "post_calibration.py": "7de7bf347e2ab05dde4d2ddd5f7263d41ee552dac5f1136d3b704fe0b9c18b35",
+    "quota.py": "8b039bc30c13e6c5a63668f3064fbb311358f9295922a817ec26f09893936f8d",
+    "server.py": "dbce4f70c2c684ac8ea5069a9dfa1d30aa33a8e1c33d274d91fd3c2a953c6951"
+  },
+  "model_identity_sha256": "b53237177d29dd4102f31c216ddd6dd4824ce1bdc51f6b5f237ed80bebc6d0ca"
+}

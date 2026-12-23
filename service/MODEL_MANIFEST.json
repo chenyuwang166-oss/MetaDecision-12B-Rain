@@ -1,0 +1,104 @@
+{
+  "adapter": {
+    "adapter_manifest_sha256": "16d244a19c0b9153f34398abf6fc4384d8ef8baf2743d34f85d3e78b2e9fd6fe",
+    "alpha": 32,
+    "base_model": "google/gemma-4-12B-it-qat-q4_0-unquantized",
+    "base_revision": "b6ed86275a6a5735884e208bfed95b445a684ca2",
+    "files": {
+      "adapter_config.json": {
+        "sha256": "3b1395214aa77355f5da3375ef3b4b64e8b826707ebad33d115ac0ab6a7612e7",
+        "size": 1237
+      },
+      "adapter_model.safetensors": {
+        "sha256": "df6aad922b0d5265372278f75a27a5841dbc60a2edfb0359ecaa188f9af1e623",
+        "size": 264603824
+      }
+    },
+    "format": "peft-lora",
+    "merged": false,
+    "rank": 16,
+    "serving_dtype": "bfloat16",
+    "stored_tensors": {
+      "dtypes": {
+        "F32": 672
+      },
+      "k_eq_v_layers_without_v_proj_lora": [],
+      "layers": 48,
+      "module_count": 336,
+      "rank": 16,
+      "targets": [
+        "down_proj",
+        "gate_proj",
+        "k_proj",
+        "o_proj",
+        "q_proj",
+        "up_proj",
+        "v_proj"
+      ],
+      "tensor_count": 672
+    },
+    "subdir": "adapter",
+    "target_modules": [
+      "down_proj",
+      "gate_proj",
+      "k_proj",
+      "o_proj",
+      "q_proj",
+      "up_proj",
+      "v_proj"
+    ]
+  },
+  "audit_files": {
+    "ADAPTER_MANIFEST.json": {
+      "sha256": "16d244a19c0b9153f34398abf6fc4384d8ef8baf2743d34f85d3e78b2e9fd6fe",
+      "size": 584
+    }
+  },
+  "awq_manifest_sha256": "65a922e33641d75c77f769cbfd4abf91c33732123041d3460c81a6d12044b8d3",
+  "base_snapshot": {
+    "repo_id": "MeTask-Rain/MetaDecision-12B-Rain",
+    "revision": "a414e94a7117d0348505634a349d233d28ff1234"
+  },
+  "files": {
+    "chat_template.jinja": {
+      "sha256": "ae53464bf3be25802b3a5b37def7fd89667067d7577049b3b2d74c4d8de4c6d4",
+      "size": 18683
+    },
+    "config.json": {
+      "sha256": "b10b34506f6aace6f748c6387ec518da333faa3855e8137ec7ba3ade673f78df",
+      "size": 5414
+    },
+    "generation_config.json": {
+      "sha256": "040d0ccb9e10df02df9738424c1ce6d20d5d15b09362da922093ccd97573dbb4",
+      "size": 255
+    },
+    "model.safetensors": {
+      "sha256": "5e0659d62dfcdb752503d695d83ba6241db811572fadb68b858ffa0c6a906bff",
+      "size": 8421320792
+    },
+    "processor_config.json": {
+      "sha256": "6b938e76555b3e9946890770e1abcd442a4718f34041a58e8139dc8ad34545c9",
+      "size": 1382
+    },
+    "tokenizer.json": {
+      "sha256": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f",
+      "size": 32169626
+    },
+    "tokenizer_config.json": {
+      "sha256": "9669970d5b0bcfcb47a09256f9e66837c313926ff15e9ba4c60e8bbe3c6bdf84",
+      "size": 3734
+    }
+  },
+  "format": "compressed-tensors",
+  "identity_sha256": "b53237177d29dd4102f31c216ddd6dd4824ce1bdc51f6b5f237ed80bebc6d0ca",
+  "local_audit_files": {
+    "AWQ_MANIFEST.json": {
+      "sha256": "65a922e33641d75c77f769cbfd4abf91c33732123041d3460c81a6d12044b8d3",
+      "size": 29209
+    },
+    "QUANTIZATION_STARTED.json": {
+      "sha256": "9e42d03cea4b8b7bb6d9e42935dd2d10f2845bf48e03d4e394ae24ba9287d3c9",
+      "size": 3831
+    }
+  }
+}
